@@ -1,7 +1,7 @@
 ﻿BEGIN TRANSACTION;
 IF NOT EXISTS (
     SELECT * FROM [__EFMigrationsHistory]
-    WHERE [MigrationId] = N'20261113215847_CreateD1c'
+    WHERE [MigrationId] = N'20261210185424_CreateD1c'
 )
 BEGIN
     CREATE TABLE [tbl_D1cs] (
@@ -53,18 +53,18 @@ BEGIN
         [OCSFINT] int NULL,
         [DXAPET] int NULL,
         [APETRS] int NULL,
-        [APETVIS] int NULL,
-        [APETQUANT] int NULL,
+        [APETVIS] bit NULL,
+        [APETQUANT] bit NULL,
         [APETANLYS] int NULL,
         [APETINT] int NULL,
         [DXTAUPET] int NULL,
         [TPETMTLRS] int NULL,
-        [TPETMTLVIS] int NULL,
-        [TPETMTLQNT] int NULL,
+        [TPETMTLVIS] bit NULL,
+        [TPETMTLQNT] bit NULL,
         [TPETMTLAYS] int NULL,
         [TPETNEORS] int NULL,
-        [TPETNEOVIS] int NULL,
-        [TPETNEOQNT] int NULL,
+        [TPETNEOVIS] bit NULL,
+        [TPETNEOQNT] bit NULL,
         [TPETNEOAYS] int NULL,
         [DXTAUPTINT] int NULL,
         [INFORISCH] int NULL,
@@ -84,13 +84,13 @@ BEGIN
         [ASYNANLYSX] nvarchar(60) NULL,
         [ASYNINT] int NULL,
         [AACRITMET] int NULL,
-        [CR1APET] int NULL,
-        [CR1PTAU217] int NULL,
-        [CR1PCPT217] int NULL,
-        [CR1PT181AB] int NULL,
-        [CR1TTABETA] int NULL,
-        [C1AB42AB40] int NULL,
-        [CR1OTH] int NULL,
+        [CR1APET] bit NULL,
+        [CR1PTAU217] bit NULL,
+        [CR1PCPT217] bit NULL,
+        [CR1PT181AB] bit NULL,
+        [CR1TTABETA] bit NULL,
+        [C1AB42AB40] bit NULL,
+        [CR1OTH] bit NULL,
         [CR1OTHX] nvarchar(60) NULL,
         [BIOSTAGE] int NULL,
         [CLINSTAGE] int NULL,
@@ -106,7 +106,7 @@ END;
 
 IF NOT EXISTS (
     SELECT * FROM [__EFMigrationsHistory]
-    WHERE [MigrationId] = N'20261113215847_CreateD1c'
+    WHERE [MigrationId] = N'20261210185424_CreateD1c'
 )
 BEGIN
     CREATE UNIQUE INDEX [IX_tbl_D1cs_PacketId] ON [tbl_D1cs] ([PacketId]);
@@ -114,11 +114,11 @@ END;
 
 IF NOT EXISTS (
     SELECT * FROM [__EFMigrationsHistory]
-    WHERE [MigrationId] = N'20261113215847_CreateD1c'
+    WHERE [MigrationId] = N'20261210185424_CreateD1c'
 )
 BEGIN
     INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
-    VALUES (N'20261113215847_CreateD1c', N'10.0.1');
+    VALUES (N'20261210185424_CreateD1c', N'10.0.1');
 END;
 
 COMMIT;

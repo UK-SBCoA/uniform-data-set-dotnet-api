@@ -84,9 +84,9 @@ namespace UDS.Net.API.Entities
 
         public int? APETRS { get; set; }
 
-        public int? APETVIS { get; set; }
+        public bool? APETVIS { get; set; }
 
-        public int? APETQUANT { get; set; }
+        public bool? APETQUANT { get; set; }
 
         public int? APETANLYS { get; set; }
 
@@ -96,17 +96,17 @@ namespace UDS.Net.API.Entities
 
         public int? TPETMTLRS { get; set; }
 
-        public int? TPETMTLVIS { get; set; }
+        public bool? TPETMTLVIS { get; set; }
 
-        public int? TPETMTLQNT { get; set; }
+        public bool? TPETMTLQNT { get; set; }
 
         public int? TPETMTLAYS { get; set; }
 
         public int? TPETNEORS { get; set; }
 
-        public int? TPETNEOVIS { get; set; }
+        public bool? TPETNEOVIS { get; set; }
 
-        public int? TPETNEOQNT { get; set; }
+        public bool? TPETNEOQNT { get; set; }
 
         public int? TPETNEOAYS { get; set; }
 
@@ -149,19 +149,19 @@ namespace UDS.Net.API.Entities
 
         public int? AACRITMET { get; set; }
 
-        public int? CR1APET { get; set; }
+        public bool? CR1APET { get; set; }
 
-        public int? CR1PTAU217 { get; set; }
+        public bool? CR1PTAU217 { get; set; }
 
-        public int? CR1PCPT217 { get; set; }
+        public bool? CR1PCPT217 { get; set; }
 
-        public int? CR1PT181AB { get; set; }
+        public bool? CR1PT181AB { get; set; }
 
-        public int? CR1TTABETA { get; set; }
+        public bool? CR1TTABETA { get; set; }
 
-        public int? C1AB42AB40 { get; set; }
+        public bool? C1AB42AB40 { get; set; }
 
-        public int? CR1OTH { get; set; }
+        public bool? CR1OTH { get; set; }
 
         [MaxLength(60)]
         public string? CR1OTHX { get; set; }

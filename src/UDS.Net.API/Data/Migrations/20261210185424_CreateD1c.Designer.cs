@@ -12,7 +12,7 @@ using UDS.Net.API.Data;
 namespace UDS.Net.API.Data.Migrations
 {
     [DbContext(typeof(ApiDbContext))]
-    [Migration("20261113215847_CreateD1c")]
+    [Migration("20261210185424_CreateD1c")]
     partial class CreateD1c
     {
         /// <inheritdoc />
@@ -4654,14 +4654,14 @@ namespace UDS.Net.API.Data.Migrations
                     b.Property<int?>("APETINT")
                         .HasColumnType("int");
 
-                    b.Property<int?>("APETQUANT")
-                        .HasColumnType("int");
+                    b.Property<bool?>("APETQUANT")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("APETRS")
                         .HasColumnType("int");
 
-                    b.Property<int?>("APETVIS")
-                        .HasColumnType("int");
+                    b.Property<bool?>("APETVIS")
+                        .HasColumnType("bit");
 
                     b.Property<string>("ASYNANLYSX")
                         .HasMaxLength(60)
@@ -4683,33 +4683,33 @@ namespace UDS.Net.API.Data.Migrations
                     b.Property<int?>("BIOSTAGE")
                         .HasColumnType("int");
 
-                    b.Property<int?>("C1AB42AB40")
-                        .HasColumnType("int");
+                    b.Property<bool?>("C1AB42AB40")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("CLINSTAGE")
                         .HasColumnType("int");
 
-                    b.Property<int?>("CR1APET")
-                        .HasColumnType("int");
+                    b.Property<bool?>("CR1APET")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("CR1OTH")
-                        .HasColumnType("int");
+                    b.Property<bool?>("CR1OTH")
+                        .HasColumnType("bit");
 
                     b.Property<string>("CR1OTHX")
                         .HasMaxLength(60)
                         .HasColumnType("nvarchar(60)");
 
-                    b.Property<int?>("CR1PCPT217")
-                        .HasColumnType("int");
+                    b.Property<bool?>("CR1PCPT217")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("CR1PT181AB")
-                        .HasColumnType("int");
+                    b.Property<bool?>("CR1PT181AB")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("CR1PTAU217")
-                        .HasColumnType("int");
+                    b.Property<bool?>("CR1PTAU217")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("CR1TTABETA")
-                        .HasColumnType("int");
+                    b.Property<bool?>("CR1TTABETA")
+                        .HasColumnType("bit");
 
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
@@ -4913,26 +4913,26 @@ namespace UDS.Net.API.Data.Migrations
                     b.Property<int?>("TPETMTLAYS")
                         .HasColumnType("int");
 
-                    b.Property<int?>("TPETMTLQNT")
-                        .HasColumnType("int");
+                    b.Property<bool?>("TPETMTLQNT")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("TPETMTLRS")
                         .HasColumnType("int");
 
-                    b.Property<int?>("TPETMTLVIS")
-                        .HasColumnType("int");
+                    b.Property<bool?>("TPETMTLVIS")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("TPETNEOAYS")
                         .HasColumnType("int");
 
-                    b.Property<int?>("TPETNEOQNT")
-                        .HasColumnType("int");
+                    b.Property<bool?>("TPETNEOQNT")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("TPETNEORS")
                         .HasColumnType("int");
 
-                    b.Property<int?>("TPETNEOVIS")
-                        .HasColumnType("int");
+                    b.Property<bool?>("TPETNEOVIS")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("TTABETAINT")
                         .HasColumnType("int");
