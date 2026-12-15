@@ -7,20 +7,10 @@ namespace UDS.Net.API.Entities
     [Table("tbl_D1cs")]
     public class D1c : Form
     {
-        public DateTime? FRMDATED1C { get; set; }
-
-        [MaxLength(60)]
-        public string? INITIALSD1C { get; set; }
-
-        public int? LANGD1C { get; set; }
-
-        public int? MODED1C { get; set; }
-
-        public int? D1CNOT { get; set; }
 
         public int? DXPLSMABIO { get; set; }
 
-        public int? DXPTAU217 { get; set; }
+        public bool? DXPTAU217 { get; set; }
 
         public int? PTAU217RS { get; set; }
 
@@ -28,13 +18,13 @@ namespace UDS.Net.API.Entities
 
         public int? PT217INT { get; set; }
 
-        public int? DXPCPT217 { get; set; }
+        public bool? DXPCPT217 { get; set; }
 
         public int? PCPT217RS { get; set; }
 
         public int? PCPT217INT { get; set; }
 
-        public int? DXOTHPLSMA { get; set; }
+        public bool? DXOTHPLSMA { get; set; }
 
         [MaxLength(60)]
         public string? DXOTHPLSMX { get; set; }
@@ -47,7 +37,7 @@ namespace UDS.Net.API.Entities
 
         public int? DXCSFBIO { get; set; }
 
-        public int? DXPT181AB { get; set; }
+        public bool? DXPT181AB { get; set; }
 
         public int? PT181ABRS { get; set; }
 
@@ -55,13 +45,13 @@ namespace UDS.Net.API.Entities
 
         public int? PT181ABINT { get; set; }
 
-        public int? DXTTABETA { get; set; }
+        public bool? DXTTABETA { get; set; }
 
         public int? TTABETARS { get; set; }
 
         public int? TTABETAINT { get; set; }
 
-        public int? DXAB42AB40 { get; set; }
+        public bool? DXAB42AB40 { get; set; }
 
         public int? AB42AB40RS { get; set; }
 
@@ -69,7 +59,7 @@ namespace UDS.Net.API.Entities
 
         public int? AB42AB40IT { get; set; }
 
-        public int? DXOTHCSF { get; set; }
+        public bool? DXOTHCSF { get; set; }
 
         [MaxLength(60)]
         public string? DXOTHCSFX { get; set; }

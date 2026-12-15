@@ -4715,11 +4715,8 @@ namespace UDS.Net.API.Data.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int?>("D1CNOT")
-                        .HasColumnType("int");
-
-                    b.Property<int?>("DXAB42AB40")
-                        .HasColumnType("int");
+                    b.Property<bool?>("DXAB42AB40")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("DXAPET")
                         .HasColumnType("int");
@@ -4730,31 +4727,31 @@ namespace UDS.Net.API.Data.Migrations
                     b.Property<int?>("DXCSFBIO")
                         .HasColumnType("int");
 
-                    b.Property<int?>("DXOTHCSF")
-                        .HasColumnType("int");
+                    b.Property<bool?>("DXOTHCSF")
+                        .HasColumnType("bit");
 
                     b.Property<string>("DXOTHCSFX")
                         .HasMaxLength(60)
                         .HasColumnType("nvarchar(60)");
 
-                    b.Property<int?>("DXOTHPLSMA")
-                        .HasColumnType("int");
+                    b.Property<bool?>("DXOTHPLSMA")
+                        .HasColumnType("bit");
 
                     b.Property<string>("DXOTHPLSMX")
                         .HasMaxLength(60)
                         .HasColumnType("nvarchar(60)");
 
-                    b.Property<int?>("DXPCPT217")
-                        .HasColumnType("int");
+                    b.Property<bool?>("DXPCPT217")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("DXPLSMABIO")
                         .HasColumnType("int");
 
-                    b.Property<int?>("DXPT181AB")
-                        .HasColumnType("int");
+                    b.Property<bool?>("DXPT181AB")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("DXPTAU217")
-                        .HasColumnType("int");
+                    b.Property<bool?>("DXPTAU217")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("DXTAUPET")
                         .HasColumnType("int");
@@ -4762,8 +4759,8 @@ namespace UDS.Net.API.Data.Migrations
                     b.Property<int?>("DXTAUPTINT")
                         .HasColumnType("int");
 
-                    b.Property<int?>("DXTTABETA")
-                        .HasColumnType("int");
+                    b.Property<bool?>("DXTTABETA")
+                        .HasColumnType("bit");
 
                     b.Property<string>("DeletedBy")
                         .HasColumnType("nvarchar(max)");
@@ -4772,9 +4769,6 @@ namespace UDS.Net.API.Data.Migrations
                         .HasColumnType("datetime2")
                         .HasColumnName("FRMDATE")
                         .HasColumnOrder(3);
-
-                    b.Property<DateTime?>("FRMDATED1C")
-                        .HasColumnType("datetime2");
 
                     b.Property<int?>("IMGRSINF")
                         .HasColumnType("int");
@@ -4814,10 +4808,6 @@ namespace UDS.Net.API.Data.Migrations
                         .HasColumnName("INITIALS")
                         .HasColumnOrder(4);
 
-                    b.Property<string>("INITIALSD1C")
-                        .HasMaxLength(60)
-                        .HasColumnType("nvarchar(60)");
-
                     b.Property<bool>("IsDeleted")
                         .HasColumnType("bit");
 
@@ -4826,16 +4816,10 @@ namespace UDS.Net.API.Data.Migrations
                         .HasColumnName("LANG")
                         .HasColumnOrder(5);
 
-                    b.Property<int?>("LANGD1C")
-                        .HasColumnType("int");
-
                     b.Property<int?>("MODE")
                         .HasColumnType("int")
                         .HasColumnName("MODE")
                         .HasColumnOrder(6);
-
-                    b.Property<int?>("MODED1C")
-                        .HasColumnType("int");
 
                     b.Property<string>("ModifiedBy")
                         .HasColumnType("nvarchar(max)");

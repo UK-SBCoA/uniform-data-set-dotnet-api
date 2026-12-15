@@ -6,37 +6,32 @@ namespace UDS.Net.Dto
 {
     public class D1cDto : FormDto
     {
-        public DateTime? FRMDATED1C { get; set; }
-        public string INITIALSD1C { get; set; }
-        public int? LANGD1C { get; set; }
-        public int? MODED1C { get; set; }
-        public int? D1CNOT { get; set; }
         public int? DXPLSMABIO { get; set; }
-        public int? DXPTAU217 { get; set; }
+        public bool? DXPTAU217 { get; set; }
         public int? PTAU217RS { get; set; }
         public int? PT217ANLYS { get; set; }
         public int? PT217INT { get; set; }
-        public int? DXPCPT217 { get; set; }
+        public bool? DXPCPT217 { get; set; }
         public int? PCPT217RS { get; set; }
         public int? PCPT217INT { get; set; }
-        public int? DXOTHPLSMA { get; set; }
+        public bool? DXOTHPLSMA { get; set; }
         public string DXOTHPLSMX { get; set; }
         public int? OTHPLSMARS { get; set; }
         public int? OPLSMANLYS { get; set; }
         public int? OPLSMAINT { get; set; }
         public int? DXCSFBIO { get; set; }
-        public int? DXPT181AB { get; set; }
+        public bool? DXPT181AB { get; set; }
         public int? PT181ABRS { get; set; }
         public int? PT181ABAYS { get; set; }
         public int? PT181ABINT { get; set; }
-        public int? DXTTABETA { get; set; }
+        public bool? DXTTABETA { get; set; }
         public int? TTABETARS { get; set; }
         public int? TTABETAINT { get; set; }
-        public int? DXAB42AB40 { get; set; }
+        public bool? DXAB42AB40 { get; set; }
         public int? AB42AB40RS { get; set; }
         public int? AB42AB40AY { get; set; }
         public int? AB42AB40IT { get; set; }
-        public int? DXOTHCSF { get; set; }
+        public bool? DXOTHCSF { get; set; }
         public string DXOTHCSFX { get; set; }
         public int? OTHCSFRS { get; set; }
         public int? OCSFANLYS { get; set; }

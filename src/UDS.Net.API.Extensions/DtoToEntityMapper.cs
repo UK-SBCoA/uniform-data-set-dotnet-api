@@ -1634,11 +1634,6 @@ namespace UDS.Net.API.Extensions
             {
                 entity.SetBaseProperties(dto);
 
-                entity.FRMDATED1C = dto.FRMDATED1C;
-                entity.INITIALSD1C = dto.INITIALSD1C;
-                entity.LANGD1C = dto.LANGD1C;
-                entity.MODED1C = dto.MODED1C;
-                entity.D1CNOT = dto.D1CNOT;
                 entity.DXPLSMABIO = dto.DXPLSMABIO;
                 entity.DXPTAU217 = dto.DXPTAU217;
                 entity.PTAU217RS = dto.PTAU217RS;

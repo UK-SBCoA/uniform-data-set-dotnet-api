@@ -1592,11 +1592,6 @@ namespace UDS.Net.API.Extensions
         {
             D1cDto dto = new D1cDto
             {
-                FRMDATED1C = d1c.FRMDATED1C,
-                INITIALSD1C = d1c.INITIALSD1C,
-                LANGD1C = d1c.LANGD1C,
-                MODED1C = d1c.MODED1C,
-                D1CNOT = d1c.D1CNOT,
                 DXPLSMABIO = d1c.DXPLSMABIO,
                 DXPTAU217 = d1c.DXPTAU217,
                 PTAU217RS = d1c.PTAU217RS,
