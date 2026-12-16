@@ -104,19 +104,19 @@ namespace UDS.Net.API.Entities
 
         public int? INFORISCH { get; set; }
 
-        public int? IMGRSINF { get; set; }
+        public bool? IMGRSINF { get; set; }
 
-        public int? IMGRSINFLC { get; set; }
+        public bool? IMGRSINFLC { get; set; }
 
-        public int? IMGRSINFCT { get; set; }
+        public bool? IMGRSINFCT { get; set; }
 
-        public int? IMGRSMICR { get; set; }
+        public bool? IMGRSMICR { get; set; }
 
-        public int? IMGRSWMH { get; set; }
+        public bool? IMGRSWMH { get; set; }
 
-        public int? IMGRSSPSID { get; set; }
+        public bool? IMGRSSPSID { get; set; }
 
-        public int? IMGRSOTH { get; set; }
+        public bool? IMGRSOTH { get; set; }
 
         [MaxLength(60)]
         public string? IMGRSOTHX { get; set; }

@@ -12,7 +12,7 @@ using UDS.Net.API.Data;
 namespace UDS.Net.API.Data.Migrations
 {
     [DbContext(typeof(ApiDbContext))]
-    [Migration("20261215204705_CreateD1c")]
+    [Migration("20261216151712_CreateD1c")]
     partial class CreateD1c
     {
         /// <inheritdoc />
@@ -4773,33 +4773,33 @@ namespace UDS.Net.API.Data.Migrations
                         .HasColumnName("FRMDATE")
                         .HasColumnOrder(3);
 
-                    b.Property<int?>("IMGRSINF")
-                        .HasColumnType("int");
+                    b.Property<bool?>("IMGRSINF")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("IMGRSINFCT")
-                        .HasColumnType("int");
+                    b.Property<bool?>("IMGRSINFCT")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("IMGRSINFLC")
-                        .HasColumnType("int");
+                    b.Property<bool?>("IMGRSINFLC")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("IMGRSINT")
                         .HasColumnType("int");
 
-                    b.Property<int?>("IMGRSMICR")
-                        .HasColumnType("int");
+                    b.Property<bool?>("IMGRSMICR")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("IMGRSOTH")
-                        .HasColumnType("int");
+                    b.Property<bool?>("IMGRSOTH")
+                        .HasColumnType("bit");
 
                     b.Property<string>("IMGRSOTHX")
                         .HasMaxLength(60)
                         .HasColumnType("nvarchar(60)");
 
-                    b.Property<int?>("IMGRSSPSID")
-                        .HasColumnType("int");
+                    b.Property<bool?>("IMGRSSPSID")
+                        .HasColumnType("bit");
 
-                    b.Property<int?>("IMGRSWMH")
-                        .HasColumnType("int");
+                    b.Property<bool?>("IMGRSWMH")
+                        .HasColumnType("bit");
 
                     b.Property<int?>("INFORISCH")
                         .HasColumnType("int");

@@ -1,7 +1,7 @@
 ﻿BEGIN TRANSACTION;
 IF NOT EXISTS (
     SELECT * FROM [__EFMigrationsHistory]
-    WHERE [MigrationId] = N'20261215204705_CreateD1c'
+    WHERE [MigrationId] = N'20261216151712_CreateD1c'
 )
 BEGIN
     CREATE TABLE [tbl_D1cs] (
@@ -63,13 +63,13 @@ BEGIN
         [TPETNEOAYS] int NULL,
         [DXTAUPTINT] int NULL,
         [INFORISCH] int NULL,
-        [IMGRSINF] int NULL,
-        [IMGRSINFLC] int NULL,
-        [IMGRSINFCT] int NULL,
-        [IMGRSMICR] int NULL,
-        [IMGRSWMH] int NULL,
-        [IMGRSSPSID] int NULL,
-        [IMGRSOTH] int NULL,
+        [IMGRSINF] bit NULL,
+        [IMGRSINFLC] bit NULL,
+        [IMGRSINFCT] bit NULL,
+        [IMGRSMICR] bit NULL,
+        [IMGRSWMH] bit NULL,
+        [IMGRSSPSID] bit NULL,
+        [IMGRSOTH] bit NULL,
         [IMGRSOTHX] nvarchar(60) NULL,
         [IMGRSINT] int NULL,
         [DXASYN] int NULL,
@@ -101,7 +101,7 @@ END;
 
 IF NOT EXISTS (
     SELECT * FROM [__EFMigrationsHistory]
-    WHERE [MigrationId] = N'20261215204705_CreateD1c'
+    WHERE [MigrationId] = N'20261216151712_CreateD1c'
 )
 BEGIN
     CREATE UNIQUE INDEX [IX_tbl_D1cs_PacketId] ON [tbl_D1cs] ([PacketId]);
@@ -109,11 +109,11 @@ END;
 
 IF NOT EXISTS (
     SELECT * FROM [__EFMigrationsHistory]
-    WHERE [MigrationId] = N'20261215204705_CreateD1c'
+    WHERE [MigrationId] = N'20261216151712_CreateD1c'
 )
 BEGIN
     INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
-    VALUES (N'20261215204705_CreateD1c', N'10.0.1');
+    VALUES (N'20261216151712_CreateD1c', N'10.0.1');
 END;
 
 COMMIT;
