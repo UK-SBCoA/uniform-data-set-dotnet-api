@@ -179,6 +179,7 @@ namespace UDS.Net.API.Extensions
                 "C2" => packet.C2?.ToFullDto(),
                 "D1a" => packet.D1a?.ToFullDto(),
                 "D1b" => packet.D1b?.ToFullDto(),
+                "D1c" => packet.D1c?.ToFullDto(),
                 _ => new FormDto()
             };
         }
@@ -248,6 +249,9 @@ namespace UDS.Net.API.Extensions
 
                         if (formKind == "D1b" && packet.D1b != null)
                             formDto = packet.D1b.ToFullDto();
+
+                        if (formKind == "D1c" && packet.D1c != null)
+                            formDto = packet.D1c.ToFullDto();
                     }
                     else
                     {
