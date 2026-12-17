@@ -177,6 +177,9 @@ namespace UDS.Net.API.Data.Migrations
                 SELECT d1a.[FormId], d1a.[PacketId], d1a.[Status], d1a.[FRMDATE], d1a.[INITIALS], d1a.[LANG], d1a.[MODE], d1a.[RMMODE], d1a.[RMREASON], d1a.[NOT], d1a.[ADMIN], 'D1a' as Kind, d1a.[CreatedAt], d1a.[CreatedBy], d1a.[ModifiedBy], d1a.[DeletedBy], d1a.[IsDeleted]
                 FROM dbo.tbl_D1as as d1a
                 UNION
+                SELECT d1b.[FormId], d1b.[PacketId], d1b.[Status], d1b.[FRMDATE], d1b.[INITIALS], d1b.[LANG], d1b.[MODE], d1b.[RMMODE], d1b.[RMREASON], d1b.[NOT], d1b.[ADMIN], 'D1b' as Kind, d1b.[CreatedAt], d1b.[CreatedBy], d1b.[ModifiedBy], d1b.[DeletedBy], d1b.[IsDeleted]
+                FROM dbo.tbl_D1bs as d1b
+                UNION
                 SELECT d1c.[FormId], d1c.[PacketId], d1c.[Status], d1c.[FRMDATE], d1c.[INITIALS], d1c.[LANG], d1c.[MODE], d1c.[RMMODE], d1c.[RMREASON], d1c.[NOT], d1c.[ADMIN], 'D1c' as Kind, d1c.[CreatedAt], d1c.[CreatedBy], d1c.[ModifiedBy], d1c.[DeletedBy], d1c.[IsDeleted]
                 FROM dbo.tbl_D1cs as d1c
             ");
@@ -238,6 +241,9 @@ namespace UDS.Net.API.Data.Migrations
                 UNION
                 SELECT d1a.[FormId], d1a.[PacketId], d1a.[Status], d1a.[FRMDATE], d1a.[INITIALS], d1a.[LANG], d1a.[MODE], d1a.[RMMODE], d1a.[RMREASON], d1a.[NOT], d1a.[ADMIN], 'D1a' as Kind, d1a.[CreatedAt], d1a.[CreatedBy], d1a.[ModifiedBy], d1a.[DeletedBy], d1a.[IsDeleted]
                 FROM dbo.tbl_D1as as d1a
+                UNION
+                SELECT d1b.[FormId], d1b.[PacketId], d1b.[Status], d1b.[FRMDATE], d1b.[INITIALS], d1b.[LANG], d1b.[MODE], d1b.[RMMODE], d1b.[RMREASON], d1b.[NOT], d1b.[ADMIN], 'D1b' as Kind, d1b.[CreatedAt], d1b.[CreatedBy], d1b.[ModifiedBy], d1b.[DeletedBy], d1b.[IsDeleted]
+                FROM dbo.tbl_D1bs as d1b
             ");
 
             migrationBuilder.DropTable(
