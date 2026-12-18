@@ -23,6 +23,7 @@ namespace UDS.Net.Dto
     [JsonDerivedType(typeof(C2Dto), "C2Dto")]
     [JsonDerivedType(typeof(D1aDto), "D1aDto")]
     [JsonDerivedType(typeof(D1bDto), "D1bDto")]
+    [JsonDerivedType(typeof(D1cDto), "D1cDto")]
     public class FormDto : BaseDto
     {
         public int VisitId { get; set; }
